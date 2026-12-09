@@ -2,11 +2,15 @@
 
 # Configuration intelligente des offres et services
 
+<img src="docs/images/ooredoo.webp" width="145" alt="Ooredoo Tunisie">
+
 **Stage ingénieur de deuxième année · Ooredoo Tunisie · ENSICAEN · 2026**
 
 Comment transformer une demande commerciale en configuration technique sans perdre un service, modifier un tarif ou recopier une règle inadaptée ?
 
 Pendant mon stage, j’ai conçu un copilote qui recherche une offre de référence, retrouve ses dépendances et prépare une configuration ainsi qu’un script BSCS. L’expert peut comparer ces deux documents à la demande initiale, examiner les réserves et décider de la publication.
+
+J’ai également mis en place des contrôles pour vérifier les propositions du copilote. Sur le scénario **Nova 5G Plus**, la configuration couvre **9 services sur 9** et passe **13 contrôles sur 13**. Le score de validation de **79/100** indique qu’une revue métier reste nécessaire.
 
 [Architecture](#architecture) · [Résultats](#résultats) · [Contact](#contact)
 
